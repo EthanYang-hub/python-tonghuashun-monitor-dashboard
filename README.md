@@ -42,3 +42,9 @@ This sanitized copy preserves the representative UI and data-fetching structure 
 2. Update `conf/cfg.ini` with your own watchlist codes.
 3. Provide your own proxy/header values through environment variables if needed.
 4. Start the app with `python 同花顺主程序.py`.
+
+
+## Screenshots
+
+![dashboard](assets/screenshots/dashboard.png)
+![exportresult](assets/screenshots/exportresult.png)
